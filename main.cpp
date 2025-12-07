@@ -162,6 +162,8 @@ bool dfs(int r, int c, vector<vector<int>>& maze, vector<vector<bool>>& visited,
 
     // No path found from this cell
     return false;
+
+
 }
 // extra helper function to print out the maze in 2d
 // array format similar to gui
@@ -188,6 +190,7 @@ void printMazeWithPath(vector<vector<int>>& maze, int ent_r, int ent_c,
     // Mark the entrance and exit
     display[ent_r][ent_c] = 'S';
     display[exit_r][exit_c] = 'E';
+
 
     // If path exists, mark it with '*'
     if (found) {
